@@ -1,0 +1,44 @@
+[
+  {
+    "title": "UI Revamp",
+    "due_date": "2025-12-10",
+    "estimated_hours": 5,
+    "importance": 8,
+    "dependencies": []
+  },
+  {
+    "title": "API Deployment",
+    "due_date": "2025-12-02",
+    "estimated_hours": 3,
+    "importance": 9,
+    "dependencies": [0]
+  },
+  {
+    "title": "Database Backup",
+    "due_date": "2025-11-29",
+    "estimated_hours": 2,
+    "importance": 7,
+    "dependencies": []
+  },
+  {
+    "title": "Security Patch",
+    "due_date": "2025-11-25",
+    "estimated_hours": 1,
+    "importance": 10,
+    "dependencies": []
+  },
+  {
+    "title": "Email Notification Fix",
+    "due_date": "2025-12-05",
+    "estimated_hours": 4,
+    "importance": 6,
+    "dependencies": [2]
+  },
+  {
+    "title": "Performance Optimization",
+    "due_date": "2025-12-08",
+    "estimated_hours": 6,
+    "importance": 9,
+    "dependencies": []
+  }
+]

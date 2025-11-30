@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Task Analyzer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">Smart Task Analyzer</div>
+
+        <!-- THEME TOGGLE -->
+        <label class="theme-switch">
+            <input type="checkbox" id="themeToggle">
+            <span class="slider"></span>
+        </label>
+    </nav>
+
+    <!-- MAIN WRAPPER -->
+    <div class="main">
+
+        <!-- INPUT CARD -->
+        <div class="card glass fade-in">
+            <h2 class="section-title">Task Input</h2>
+
+            <textarea id="json" class="json-box" rows="10" placeholder="Paste tasks JSON here..."></textarea>
+
+            <div class="controls">
+                <select id="strategy" class="select-box">
+                    <option value="balance">Smart Balance</option>
+                    <option value="fastest">Fastest Wins</option>
+                    <option value="impact">High Impact</option>
+                    <option value="deadline">Deadline Driven</option>
+                </select>
+
+                <button id="analyzeBtn" class="btn primary">Analyze</button>
+                <button id="topBtn" class="btn secondary">Top 3</button>
+            </div>
+        </div>
+
+        <!-- RESULTS -->
+        <div id="output" class="results-container"></div>
+
+    </div>
+
+    <!-- TOAST NOTIFICATIONS -->
+    <div id="toast"></div>
+
+    <div class="footer">
+        Built with ❤️ | Smart Task Analyzer | 2025
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
